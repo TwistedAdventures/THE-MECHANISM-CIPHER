@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Cryptic Dungeon - Puzzle Collection</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Crimson+Text:wght@400;600;700&display=swap');
+        
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            font-family: 'Crimson Text', serif;
+            background: linear-gradient(135deg, #0a0a0a 0%, #1a0f2e 50%, #0a0a0a 100%);
+            color: #e0e0e0;
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+        
+        .container { max-width: 1400px; margin: 0 auto; }
+        
+        h1 {
+            font-family: 'Cinzel', serif;
+            font-size: 4rem;
+            text-align: center;
+            background: linear-gradient(135deg, #d4af37 0%, #ffd700 50%, #d4af37 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 20px;
+            letter-spacing: 6px;
+            text-shadow: 0 0 30px rgba(212, 175, 55, 0.5);
+        }
+        
+        .subtitle {
+            text-align: center;
+            color: #b8924a;
+            font-size: 1.5rem;
+            margin-bottom: 50px;
+            font-style: italic;
+        }
+        
+        .intro {
+            background: rgba(20, 20, 30, 0.8);
+            border: 2px solid #8b6914;
+            border-radius: 15px;
+            padding: 40px;
+            margin-bottom: 50px;
+            text-align: center;
+        }
+        
+        .intro p { font-size: 1.3rem; line-height: 1.8; color: #d4af37; }
+        
+        .puzzles-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin-bottom: 50px;
+        }
+        
+        .puzzle-card {
+            background: linear-gradient(135deg, rgba(45, 24, 16, 0.9), rgba(26, 15, 15, 0.9));
+            border: 3px solid #8b6914;
+            border-radius: 15px;
+            padding: 30px;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+        
+        .puzzle-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 40px rgba(212, 175, 55, 0.4);
+            border-color: #d4af37;
+        }
+        
+        .puzzle-title {
+            font-family: 'Cinzel', serif;
+            font-size: 1.8rem;
+            color: #d4af37;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+        
+        .puzzle-difficulty {
+            text-align: center;
+            margin-bottom: 15px;
+            font-weight: bold;
+        }
+        
+        .diff-easy { color: #4CAF50; }
+        .diff-medium { color: #FFC107; }
+        .diff-hard { color: #FF9800; }
+        .diff-extreme { color: #F44336; }
+        .diff-insane { color: #9C27B0; }
+        
+        .puzzle-desc {
+            color: #b8924a;
+            font-size: 1.1rem;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+        
+        .puzzle-link {
+            display: block;
+            background: linear-gradient(135deg, #8b6914, #6a5010);
+            color: white;
+            text-decoration: none;
+            padding: 12px 30px;
+            border-radius: 8px;
+            text-align: center;
+            font-family: 'Cinzel', serif;
+            letter-spacing: 2px;
+            transition: all 0.3s ease;
+        }
+        
+        .puzzle-link:hover {
+            background: linear-gradient(135deg, #d4af37, #b8924a);
+            transform: scale(1.05);
+        }
+        
+        .main-game {
+            grid-column: 1 / -1;
+            background: linear-gradient(135deg, rgba(157, 78, 221, 0.2), rgba(90, 24, 154, 0.2));
+            border: 3px solid #9d4edd;
+        }
+        
+        .main-game:hover { border-color: #c77dff; }
+        
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            padding: 30px;
+            border-top: 2px solid #8b6914;
+            color: #b8924a;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>⚔️ THE CRYPTIC DUNGEON ⚔️</h1>
+        <p class="subtitle">A Collection of 13 Deadly Puzzles & Ciphers</p>
+        
+        <div class="intro">
+            <p>
+                Welcome, brave soul, to the Cryptic Dungeon.<br>
+                Within these halls lie <strong>13 deadly challenges</strong>—each more devious than the last.<br>
+                Solve ciphers. Decode riddles. Uncover secrets.<br>
+                <em>Only the sharpest minds will survive.</em>
+            </p>
+        </div>
+        
+        <div class="puzzles-grid">
+            <div class="puzzle-card main-game">
+                <div class="puzzle-title">🎮 THE CRYPTIC DUNGEON GAME</div>
+                <div class="puzzle-difficulty diff-extreme">⚠️ DIFFICULTY: EXTREME</div>
+                <div class="puzzle-desc">
+                    The main adventure! Explore 13+ rooms, solve 8 ciphers, fight enemies, use items strategically, 
+                    and survive deadly traps. Combat system, flight mechanics, 40+ items with specific uses, 50+ death scenarios.
+                    Collect 8 secrets to unlock the treasure room! Beware: saying certain things triggers instant death...
+                </div>
+                <a href="dungeon_game.html" class="puzzle-link">🚪 ENTER THE DUNGEON</a>
+            </div>
+            
+            <div class="puzzle-card">
+                <div class="puzzle-title">🔐 THE CRYPTEX</div>
+                <div class="puzzle-difficulty diff-medium">DIFFICULTY: MEDIUM</div>
+                <div class="puzzle-desc">
+                    An ancient cryptex holds a secret word. Solve the riddle about the legendary King Vortigern, 
+                    align the rings correctly, and unlock the mechanism. One wrong answer and it resets!
+                </div>
+                <a href="cryptex_puzzle.html" class="puzzle-link">UNLOCK</a>
+            </div>
+            
+            <div class="puzzle-card">
+                <div class="puzzle-title">🔗 THE CHARADE CHAINS</div>
+                <div class="puzzle-difficulty diff-hard">DIFFICULTY: HARD</div>
+                <div class="puzzle-desc">
+                    Four cryptic riddles form keyword V5MT. Use it to decrypt multi-layer cipher JGHKN. 
+                    Features Caesar shift, reversal, Atbash, and keyword offset. Answer: DEATH.
+                </div>
+                <a href="charade_chains.html" class="puzzle-link">SOLVE</a>
+            </div>
+            
+            <div class="puzzle-card">
+                <div class="puzzle-title">🗝️ THE POLYBIUS CUBE</div>
+                <div class="puzzle-difficulty diff-hard">DIFFICULTY: HARD</div>
+                <div class="puzzle-desc">
+                    Navigate a 3D Polybius cipher using cube face notation. Decode X-Y-Z coordinates to reveal 
+                    the hidden message. Requires spatial thinking and careful coordinate tracking.
+                </div>
+                <a href="polybius_cube.html" class="puzzle-link">DECODE</a>
+            </div>
+            
+            <div class="puzzle-card">
+                <div class="puzzle-title">⚰️ THE NULL CIPHER</div>
+                <div class="puzzle-difficulty diff-medium">DIFFICULTY: MEDIUM</div>
+                <div class="puzzle-desc">
+                    A haunting poem conceals a deadly secret. Read the first letter of each line to uncover 
+                    the acrostic message. The dead speak in riddles—listen carefully to what they say.
+                </div>
+                <a href="null_cipher.html" class="puzzle-link">REVEAL</a>
+            </div>
+            
+            <div class="puzzle-card">
+                <div class="puzzle-title">🔍 THE HIDDEN CIPHER</div>
+                <div class="puzzle-difficulty diff-extreme">DIFFICULTY: EXTREME</div>
+                <div class="puzzle-desc">
+                    Three dungeon scenes hide letters K, E, Y within cracks, lines, and decorations. 
+                    Perfectly camouflaged—exact color matching with 170-274 decoy lines per image! 
+                    Download images and zoom to search pixel-by-pixel. Nearly impossible!
+                </div>
+                <a href="real_steganography_puzzle.html" class="puzzle-link">SEARCH</a>
+            </div>
+            
+            <div class="puzzle-card">
+                <div class="puzzle-title">🎭 THE WONDERLAND CIPHER</div>
+                <div class="puzzle-difficulty diff-insane">DIFFICULTY: INSANE ☠️</div>
+                <div class="puzzle-desc">
+                    Alice in Wonderland meets extreme cryptography. Character substitution, reversed text, 
+                    layered encoding, anti-cheat protection. Requires literary knowledge and cipher expertise. 
+                    Solution: CONSCIOUSTREE. Nearly impossible without dedication!
+                </div>
+                <a href="wonderland_cipher.html" class="puzzle-link">ENTER WONDERLAND</a>
+            </div>
+            
+            <div class="puzzle-card">
+                <div class="puzzle-title">🗣️ THE PHONETIC CIPHER</div>
+                <div class="puzzle-difficulty diff-insane">DIFFICULTY: INSANE ☠️</div>
+                <div class="puzzle-desc">
+                    Decode phonetically spelled words: "TWIE-STED-WINGZ" → TWISTEDWINGS. Then solve backward! 
+                    Features anti-cheat that detects reversed inputs. Brutally difficult dual-direction puzzle.
+                </div>
+                <a href="phonetic_cipher.html" class="puzzle-link">DECODE</a>
+            </div>
+            
+            <div class="puzzle-card">
+                <div class="puzzle-title">🧚 DAILY FAIRY CIPHER</div>
+                <div class="puzzle-difficulty diff-medium">DIFFICULTY: VARIES DAILY</div>
+                <div class="puzzle-desc">
+                    A new cipher puzzle generated every day! Date-seeded challenges with varying difficulty. 
+                    Solve today's puzzle and return tomorrow for a fresh challenge. Fairy realm themed.
+                </div>
+                <a href="daily_fairy_cipher.html" class="puzzle-link">TODAY'S PUZZLE</a>
+            </div>
+            
+            <div class="puzzle-card">
+                <div class="puzzle-title">👑 THE FINAL BOSS</div>
+                <div class="puzzle-difficulty diff-insane">DIFFICULTY: INSANE ☠️</div>
+                <div class="puzzle-desc">
+                    Six layers of encryption. No hints. No mercy. Caesar, Atbash, keyword, reversal—all stacked. 
+                    The ultimate test for cipher masters. Sarcastic victory message mocks your achievement!
+                </div>
+                <a href="final_boss_cipher.html" class="puzzle-link">FACE THE BOSS</a>
+            </div>
+            
+            <div class="puzzle-card">
+                <div class="puzzle-title">⚙️ THE MECHANISM CIPHER</div>
+                <div class="puzzle-difficulty diff-hard">DIFFICULTY: HARD</div>
+                <div class="puzzle-desc">
+                    When the forbidden combination is spoken, ancient gears turn and five doors unlock. 
+                    Five creatures. Five mechanisms. Decrypt EQRVX using only the cryptic clue: 
+                    "The ancient gears turn in sequence." No instructions. No examples. Answer: DOORS.
+                </div>
+                <a href="mechanism_cipher.html" class="puzzle-link">UNLOCK</a>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p><strong>The Cryptic Dungeon</strong> - 13 Deadly Puzzles</p>
+            <p>Created for those who seek the ultimate cipher challenge</p>
+            <p style="margin-top: 20px; font-style: italic; color: #8b6914;">
+                "In the darkness of the dungeon, only the clever survive."
+            </p>
+        </div>
+    </div>
+</body>
+</html>
